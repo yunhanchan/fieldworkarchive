@@ -11,7 +11,7 @@ permalink: /weeks/week-15/
 
 ## TRACE｜痕跡
 
-![共同繪製的教室導航地圖]({{ '/assets/images/1215.JPG' | relative_url }}) 上課大家分享自己的作品（忘記拍找只拍到這張）
+![共同繪製的教室導航地圖]({{ '/assets/images/1215.JPG' | relative_url }}) 上課大家分享自己的作品（忘記拍照只拍到這張）
 ![共同繪製的教室導航地圖]({{ '/assets/images/1215-2.JPG' | relative_url }}) 下課後幫可薆試玩他的作品
 
 ## FRICTION｜摩擦
