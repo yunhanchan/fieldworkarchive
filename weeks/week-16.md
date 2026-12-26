@@ -11,11 +11,11 @@ permalink: /weeks/week-16/
 
 ## WORK｜作品基本資料
 
-* **作品名稱：**
-* **媒材／形式：**
-* **尺寸或時間長度：**
-* **發生或展示的場域：**
-* **創作年份：**
+* **作品名稱：《聲之國》前導觀測計劃
+* **媒材／形式：複合媒材、物件、文本、互動介面
+* **尺寸或時間長度：依場地而定
+* **發生或展示的場域：白盒子的空間
+* **創作年份：2026
 
 ## ARTIST STATEMENT｜作品自述
 
@@ -42,6 +42,9 @@ permalink: /weeks/week-16/
 5. 影片、聲音或互動版本連結
 
 ![共同繪製的教室導航地圖]({{ '/assets/images/IMG_9877.JPG' | relative_url }}) 評圖現場
+
+互動介面：https://elaborate-melomakarona-a6910f.netlify.app
+（需要輸入密碼：My-Drop-Site）
 
 ## FIELDWORK BECAME FORM｜田野如何成為形式？
 
