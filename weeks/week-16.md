@@ -51,12 +51,6 @@ permalink: /weeks/week-16/
 
 ## DOCUMENTATION｜作品紀錄
 
-1. 作品全景
-2. 關鍵細節
-3. 作品與身體／場域的關係
-4. 實際運作或觀眾經驗
-5. 影片、聲音或互動版本連結
-
 ![共同繪製的教室導航地圖]({{ '/assets/images/IMG_9877.JPG' | relative_url }}) 評圖現場
 
 互動介面：https://elaborate-melomakarona-a6910f.netlify.app
